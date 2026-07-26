@@ -1,0 +1,7 @@
+version: '3.8'
+
+services:
+  vps-ubuntu:
+    build: .
+    container_name: vps_root_bore
+    restart: always
