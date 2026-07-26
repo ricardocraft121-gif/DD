@@ -31,4 +31,4 @@ RUN wget https://github.com/ekzhang/bore/releases/download/v0.5.0/bore-v0.5.0-x8
 EXPOSE 22
 
 # 4. Iniciar el servicio SSH y conectar el puerto 22 a bore.pub
-CMD /usr/sbin/sshd -D & sleep 2 && bore local 22 --to bore.pub
+CMD /usr/sbin/sshd -D & sleep 2 && bore local 22 --to bore.pub --port 19367
